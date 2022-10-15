@@ -1,0 +1,4 @@
+Storm International is a [commercial cleaning company](https://www.storminternational.com.au/) that prides itself on making first impressions last. We’re an ambitious company and only work with equally ambitious clients who never settle for anything less than the best.
+We cover the greater Sydney metropolitan area, NSW, VIC, QLD, SA, ACT, WA, TAS, and NT. So, if your premises is located in any of these areas, then we’re right around the corner.
+Professional excellence is one of the cornerstones of our company, and we always stay up to date on the best practices in commercial cleaning. That way, we can give our team the best possible training so that they can provide you with the best possible service.
+Visit our office today at Unit 18, 55-61 Pine Road, Yennora NSW 2161 Australia, or call us at (02) 9681 6875 for bookings.
